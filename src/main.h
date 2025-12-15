@@ -31,13 +31,9 @@ typedef struct _xvid_transcode_module_t
 int read_config_file(xvid_transcode_module_t *mod, char *file, int read);
 int read_matrix(int *matrix, const char *filename);
 
+extern GtkBuilder *builder; 
 extern GtkWidget *window1;
-extern GtkWidget *window2;
-extern GtkWidget *quant_intra_matrix_dlg;
-extern GtkWidget *quant_inter_matrix_dlg;
-extern GtkWidget *load_settings_dlg;
-extern GtkWidget *save_settings_dlg;
-extern GtkWidget *matrix_edit_filsel_dlg;
+extern GtkWidget *matrix_edit_dlg;
 
 extern xvid_transcode_module_t xcfg;
 extern xvid_transcode_module_t xcfg_sav;
@@ -48,8 +44,4 @@ int window2xvidcfg(void);
 
 int matrix2window(int *matrix);
 int window2matrix(int *matrix);
-
-
-
-
 

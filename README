@@ -9,13 +9,7 @@ intended to be used with XviD 1.0 (dev-api-4)
 
 Current releases are at
  
-  http://zebra.fh-weingarten.de/~transcode/xvid4conf/
-
-Or fetch from CVS
-
-  cvs -z3 -d :pserver:cvs@cvs.exit1.org:/cvstc login
-  cvs -z3 -d :pserver:cvs@cvs.exit1.org:/cvstc checkout xvid4conf
-
+  http://twolife.org/xvid4conf/
 
 ========
 Features
@@ -25,18 +19,12 @@ Features
 - Very helpful and verbose tooltips
 - Simple matrix editor
 - automatic reading/saving if requested
-- Native GTK2 application
-
-=====
-NOTES
-=====
-- Use config files created with version 1.9 only with 
-  transcode > 0.6.11
-- Version 0.11 is for xvidcore-beta3.
+- Native GTK2/GTK3 application
 
 =====
 Links
 =====
 
 [1] http://www.xvid.org
-[2] http://zebra.fh-weingarten.de/~transcode/
+[2] https://bitbucket.org/france/transcode-tcforge
+

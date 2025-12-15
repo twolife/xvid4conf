@@ -1,7 +1,5 @@
-	dnl Process this file with autoconf to produce a configure script.
-
-AC_INIT(configure.in)
-AM_INIT_AUTOMAKE(xvid4conf, 1.12)
+AC_INIT(xvid4conf, 1.13)
+AM_INIT_AUTOMAKE(AC_PACKAGE_NAME, AC_PACKAGE_VERSION)
 AM_CONFIG_HEADER(config.h)
 AM_MAINTAINER_MODE
 
@@ -10,13 +8,21 @@ AC_PROG_CC
 AM_PROG_CC_STDC
 AC_HEADER_STDC
 
-pkg_modules="gtk+-2.0 >= 2.0.0"
-PKG_CHECK_MODULES(PACKAGE, [$pkg_modules])
-AC_SUBST(PACKAGE_CFLAGS)
-AC_SUBST(PACKAGE_LIBS)
+
+AC_ARG_ENABLE(gtk3, [AS_HELP_STRING(--enable-gtk3,
+                                     [enable gtk3 support])])
+if test x$enable_gtk3 = xyes; then
+pkg_modules="gtk+-3.0 >= 3.0.0"
+else
+pkg_modules="gtk+-2.0 >= 2.20.0"
+fi
+
+PKG_CHECK_MODULES(GTK, [$pkg_modules])
+
+AC_SUBST(GTK_CFLAGS)
+AC_SUBST(GTK_LIBS)
 
 AC_OUTPUT([
 Makefile
 src/Makefile
 ])
-

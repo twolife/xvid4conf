@@ -1,3 +1,6 @@
+xvid4conf 1.13
+ - Gtk+3 port.
+
 xvid4conf 1.12
  - make some textfields a spinbox because this is more appropriate
  - added hints to About Box.

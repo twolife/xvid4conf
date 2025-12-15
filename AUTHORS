@@ -13,4 +13,6 @@ And yet again, Edouard Gomez polished the GUI
 The config file parser lib (configs.c configs.h) was written by
 Chris C. Hoover for transcode.
 
-Sun Aug 10 13:56:23 CEST 2003
+GTK+3 port by Sebastien NOEL
+
+Mon, 13 Feb 2012 11:35:03 +0100
