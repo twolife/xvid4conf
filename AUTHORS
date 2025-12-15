@@ -1,0 +1,16 @@
+xvid4conf was written by 
+
+  Tilmann Bitterberg <transcode at tibit.org>
+
+The comments for the tooltips are from Edouard Gomez' sample
+configuration file.
+
+Quite some code was taken from Edouard Gomez' export_xvid4 module
+which is part of transcode.
+
+And yet again, Edouard Gomez polished the GUI
+
+The config file parser lib (configs.c configs.h) was written by
+Chris C. Hoover for transcode.
+
+Sun Aug 10 13:56:23 CEST 2003
