@@ -17,7 +17,7 @@ on_load_settings_filesel_but_clicked   (GtkButton       *button,
                                         gpointer         user_data)
 {
     GtkEntry *text = GTK_ENTRY (gtk_builder_get_object (builder, "load_file_name_text"));
-    GtkFileChooserDialog *chooser = gtk_file_chooser_dialog_new(
+    GtkWidget *chooser = gtk_file_chooser_dialog_new(
         "Select File to load settings from",
         GTK_WINDOW(window1),
         GTK_FILE_CHOOSER_ACTION_OPEN,
@@ -47,7 +47,7 @@ on_save_settings_filesel_but_clicked   (GtkButton       *button,
                                         gpointer         user_data)
 {
     GtkEntry *text = GTK_ENTRY (gtk_builder_get_object (builder, "save_file_name_text"));
-    GtkFileChooserDialog *chooser = gtk_file_chooser_dialog_new(
+    GtkWidget *chooser = gtk_file_chooser_dialog_new(
         "Select File to Save settings to",
         GTK_WINDOW(window1),
         GTK_FILE_CHOOSER_ACTION_SAVE,
@@ -245,7 +245,7 @@ on_open_matrix_file_dlg_clicked        (GtkButton       *button,
                                         gpointer         user_data)
 {
     GtkEntry *text = GTK_ENTRY (gtk_builder_get_object (builder, "matrix_edit_file"));
-    GtkFileChooserDialog *chooser = gtk_file_chooser_dialog_new(
+    GtkWidget *chooser = gtk_file_chooser_dialog_new(
         "Select Matrix File",
         GTK_WINDOW(window1),
         GTK_FILE_CHOOSER_ACTION_OPEN,
@@ -274,7 +274,7 @@ void
 on_clear_matrix_but_clicked            (GtkButton       *button,
                                         gpointer         user_data)
 {
-    GtkWidget *c;
+    GObject *c;
     char field[128];
     int i, j;
 
@@ -293,7 +293,7 @@ on_load_intra_matrix_file_but_clicked  (GtkButton       *button,
                                         gpointer         user_data)
 {
     GtkEntry *text = GTK_ENTRY (gtk_builder_get_object (builder, "quant_intra_matrix"));
-    GtkFileChooserDialog *chooser = gtk_file_chooser_dialog_new(
+    GtkWidget *chooser = gtk_file_chooser_dialog_new(
         "Select File for the INTRA matrix",
         GTK_WINDOW(window1),
         GTK_FILE_CHOOSER_ACTION_OPEN,
@@ -323,7 +323,7 @@ on_load_inter_matrix_file_but_clicked  (GtkButton       *button,
                                         gpointer         user_data)
 {
     GtkEntry *text = GTK_ENTRY (gtk_builder_get_object (builder, "quant_inter_matrix"));
-    GtkFileChooserDialog *chooser = gtk_file_chooser_dialog_new(
+    GtkWidget *chooser = gtk_file_chooser_dialog_new(
         "Select File to read INTER matrix from",
         GTK_WINDOW(window1),
         GTK_FILE_CHOOSER_ACTION_OPEN,
